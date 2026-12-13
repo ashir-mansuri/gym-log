@@ -1,5 +1,5 @@
 // Gym Log service worker: works offline, picks up updates when online.
-const CACHE = 'gymlog-v6';
+const CACHE = 'gymlog-v7';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
